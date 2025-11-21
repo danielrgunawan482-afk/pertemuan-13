@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Saya</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      color: #333;
+    }
+    /* Navbar Styles */
+    nav {
+      background: #4a90e2;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    nav ul li {
+      display: inline;
+      margin: 0 20px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      padding: 10px;
+      transition: background 0.3s;
+    }
+    nav ul li a:hover {
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 5px;
+    }
+    header {
+      background: #4a90e2;
+      padding: 40px;
+      text-align: center;
+      color: white;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 40px;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-size: 18px;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+    .section-title {
+      font-size: 28px;
+      margin-top: 40px;
+      border-left: 6px solid #4a90e2;
+      padding-left: 10px;
+    }
+    .about, .latihan, .galeri, .contact {
+      margin-top: 20px;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .projects-grid, .galeri-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .project-card, .galeri-card {
+      background: #e9ecef;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .project-card h3, .galeri-card h3 {
+      margin-top: 0;
+    }
+    .galeri-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+    .project-card a {
+      color: #4a90e2;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .project-card a:hover {
+      text-decoration: underline;
+    }
+    /* Form Styles */
+    .contact form {
+      display: flex;
+      flex-direction: column;
+    }
+    .contact label {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    .contact input, .contact textarea {
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+    .contact textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+    .contact button {
+      margin-top: 20px;
+      padding: 10px;
+      background: #4a90e2;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .contact button:hover {
+      background: #357abd;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #4a90e2;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#latihan">Latihan</a></li>
+      <li><a href="#galeri">Galeri</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </nav>
+  <header id="home">
+    <h1>Daniel Rivaldus Gunawan</h1>
+  </header>
+  <div class="container">
+    <h2 class="section-title" id="tentang">Tentang Saya</h2>
+    <div class="about">
+      <p>Halo! Saya adalah seorang pengembang web yang berpengalaman dalam membuat website modern, responsif, dan berkualitas tinggi. Saya senang bekerja pada proyek desain maupun pengembangan web.</p>
+    </div>
+    <h2 class="section-title" id="galeri">Galeri</h2>
+    <div class="galeri">
+      <div class="galeri-grid">
+        <div class="galeri-card">
+          <img src="img/falll.JPG" alt="Gambar Random 1">
+          <h3>Gambar 1</h3>
+          <p>Deskripsi gambar acak.</p>
+        </div>
+        <div class="galeri-card">
+          <img src="img/gunawan.jpg" alt="Gambar Random 2">
+          <h3>Gambar 2</h3>
+          <p>Deskripsi gambar acak.</p>
+        </div>
+        <div class="galeri-card">
+          <img src="img/rifal.JPG" alt="Gambar Random 3">
+          <h3>Gambar 3</h3>
+          <p>Deskripsi gambar acak.</p>
+        </div>
+        <div class="galeri-card">
+          <img src="img/rival.JPG" alt="Gambar Random 4">
+          <h3>Gambar 4</h3>
+          <p>Deskripsi gambar acak.</p>
+        </div>
+      </div>
+    </div>
+    <h2 class="section-title" id="latihan">Latihan</h2>
+    <div class="latihan">
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Latihan 2</h3>
+          <p>Deskripsi singkat tentang latihan yang pernah Anda buat.</p>
+          <a href="https://github.com/danielrgunawan482-afk/pertemuan-2" target="_blank">Lihat di Github</a>
+        </div>
+        <div class="project-card">
+          <h3>Latihan 3</h3>
+          <p>Deskripsi singkat tentang latihan lainnya.</p>
+          <a href="https://github.com/danielrgunawan482-afk/Pertemuan-3" target="_blank">Lihat di Github</a>
+        </div>
+        <div class="project-card">
+          <h3>Latihan 4</h3>
+          <p>Deskripsi singkat latihan.</p>
+          <a href="https://github.com/danielrgunawan482-afk/pertemuan-4" target="_blank">Lihat di Github</a>
+        </div>
+        <div class="project-card">
+          <h3>Latihan 5</h3>
+          <p>Deskripsi singkat latihan.</p>
+          <a href="https://github.com/danielrgunawan482-afk/pertemuan-5" target="_blank">Lihat di Github</a>
+        </div>
+        <div class="project-card">
+          <h3>Latihan 6</h3>
+          <p>Deskripsi singkat latihan.</p>
+          <a href="https://github.com/danielrgunawan482-afk/pertemuan-6" target="_blank">Lihat di Github</a>
+        </div>
+        <div class="project-card">
+          <h3>Latihan 7</h3>
+          <p>Deskripsi singkat latihan.</p>
+          <a href="https://github.com/danielrgunawan482-afk/pertemuan-7" target="_blank">Lihat di Github</a>
+        </div>
+        <div class="project-card">
+          <h3>Latihan 8</h3>
+          <p>Deskripsi singkat latihan.</p>
+          <a href="https://github.com/danielrgunawan482-afk/pertemuan8" target="_blank">Lihat di Github</a>
+        </div>
+        <div class="project-card">
+          <h3>Latihan 9</h3>
+          <p>Deskripsi singkat latihan.</p>
+          <a href="https://github.com/danielrgunawan482-afk/pertemuan-9" target="_blank">Lihat di Github</a>
+        </div>
+        <div class="project-card">
+          <h3>Latihan 10</h3>
+          <p>Deskripsi singkat latihan.</p>
+          <a href="https://github.com/danielrgunawan482-afk/pertemuan-10" target="_blank">Lihat di Github</a>
+        </div>
+        <div class="project-card">
+          <h3>Latihan 12</h3>
+          <p>Deskripsi singkat latihan.</p>
+          <a href="https://github.com/danielrgunawan482-afk/pertemuan-12" target="_blank">Lihat di Github</a>
+        </div>
+        <div class="project-card">
+          <h3>Latihan 13</h3>
+          <p>Deskripsi singkat latihan.</p>
+          <a href="https://github.com/danielrgunawan482-afk/pertemuan-13" target="_blank">Lihat di Github</a>
+        </div>
+    
+
+    <h2 class="section-title" id="kontak">Kontak</h2>
+    <div class="contact">
+      <form action="mailto:emailanda@example.com" method="post" enctype="text/plain">
+        <label for="nama">Nama:</label>
+        <input type="text" id="nama" name="nama" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="pesan">Pesan:</label>
+        <textarea id="pesan" name="pesan" required></textarea>
+
+        <button type="submit">Kirim Pesan</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Portfolio Anda</p>
+  </footer>
+</body>
+</html>
